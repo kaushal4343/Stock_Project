@@ -1,0 +1,472 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===========================
+   GLOBAL
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0f172a;
+    color:#fff;
+}
+
+a{
+    text-decoration:none;
+}
+
+img{
+    max-width:100%;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.custom-navbar{
+    background:#111827;
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.navbar-brand{
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+/* ===========================
+   HERO SECTION
+=========================== */
+
+.hero-section{
+    padding:90px 0;
+    background:linear-gradient(135deg,#1e3a8a,#0f172a);
+}
+
+.hero-title{
+    font-size:52px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.hero-text{
+    color:#cbd5e1;
+    font-size:18px;
+    line-height:1.7;
+    max-width:700px;
+    margin:auto;
+}
+
+/* ===========================
+   SEARCH BOX
+=========================== */
+
+.search-box{
+    display:flex;
+    gap:15px;
+}
+
+.search-box input{
+    height:60px;
+    border:none;
+    border-radius:15px;
+    background:#fff;
+}
+
+.search-box input:focus{
+    box-shadow:none;
+}
+
+.search-box button{
+    border-radius:15px;
+    padding:0 35px;
+}
+
+/* ===========================
+   SECTION TITLE
+=========================== */
+
+.section-title{
+    font-weight:700;
+}
+
+.result-count{
+    color:#94a3b8;
+}
+
+/* ===========================
+   STOCK CARD
+=========================== */
+
+.stock-card{
+    background:#1e293b;
+    border-radius:20px;
+    padding:30px;
+    transition:.35s;
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.stock-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 40px rgba(0,0,0,.35);
+}
+
+.stock-card h3{
+    font-size:28px;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.symbol{
+    color:#94a3b8;
+    font-size:18px;
+}
+
+.stock-badge{
+    background:#0ea5e9;
+    color:#fff;
+    padding:8px 15px;
+    border-radius:50px;
+    font-size:14px;
+    font-weight:600;
+}
+
+.stock-card .btn{
+    border-radius:12px;
+    padding:10px 25px;
+}
+
+/* ===========================
+   COMPANY HEADER
+=========================== */
+
+.company-banner{
+    padding:70px 0;
+    background:linear-gradient(135deg,#1d4ed8,#1e293b);
+}
+
+.company-name{
+    font-size:55px;
+    font-weight:700;
+    margin-top:10px;
+}
+
+.company-symbol{
+    color:#d1d5db;
+    font-size:22px;
+}
+
+/* ===========================
+   INFO CARD
+=========================== */
+
+.info-card{
+    background:#1e293b;
+    padding:30px;
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,.08);
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+.info-card h3,
+.info-card h4{
+    font-weight:700;
+}
+
+/* ===========================
+   INFO BOX
+=========================== */
+
+.info-box{
+    background:#0f172a;
+    padding:20px;
+    border-radius:15px;
+    height:100%;
+    border:1px solid rgba(255,255,255,.06);
+}
+
+.info-box h6{
+    color:#38bdf8;
+    margin-bottom:10px;
+    font-weight:600;
+}
+
+.info-box h4{
+    font-size:28px;
+    font-weight:700;
+}
+
+.info-box p{
+    color:#d1d5db;
+    margin-bottom:0;
+}
+
+/* ===========================
+   PRICE CARD
+=========================== */
+
+.price-card{
+    background:linear-gradient(135deg,#2563eb,#38bdf8);
+    border-radius:20px;
+    padding:40px 20px;
+    text-align:center;
+    color:#fff;
+    box-shadow:0 20px 40px rgba(0,0,0,.30);
+}
+
+.price-card h2{
+    font-size:42px;
+    font-weight:700;
+    margin:20px 0;
+}
+
+.price-card h5{
+    font-weight:700;
+}
+
+/* ===========================
+   ABOUT
+=========================== */
+
+.about-text{
+    color:#d1d5db;
+    line-height:1.9;
+    font-size:17px;
+}
+
+/* ===========================
+   QUICK STATS
+=========================== */
+
+.quick-stats{
+    background:transparent;
+}
+
+.quick-stats .list-group-item{
+    background:transparent;
+    color:#fff;
+    border-color:rgba(255,255,255,.08);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 0;
+}
+
+.quick-stats span{
+    font-weight:600;
+    color:#38bdf8;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.btn-info{
+    transition:.3s;
+}
+
+.btn-info:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(14,165,233,.35);
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+.footer{
+    background:#111827;
+    border-top:1px solid rgba(255,255,255,.08);
+}
+
+.footer p{
+    color:#9ca3af;
+}
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#0f172a;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#38bdf8;
+    border-radius:20px;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:992px){
+
+.hero-title{
+    font-size:42px;
+}
+
+.company-name{
+    font-size:42px;
+}
+
+.search-box{
+    flex-direction:column;
+}
+
+.search-box button{
+    width:100%;
+}
+
+}
+
+@media(max-width:768px){
+
+.hero-section{
+    padding:60px 0;
+}
+
+.hero-title{
+    font-size:34px;
+}
+
+.company-name{
+    font-size:34px;
+}
+
+.stock-card{
+    padding:20px;
+}
+
+.stock-card h3{
+    font-size:22px;
+}
+
+.info-card{
+    padding:20px;
+}
+
+.price-card h2{
+    font-size:34px;
+}
+
+.company-banner{
+    padding:50px 0;
+}
+
+.hero-text{
+    font-size:16px;
+}
+
+.about-text{
+    font-size:16px;
+}
+
+}
+
+@media(max-width:576px){
+
+.navbar-brand{
+    font-size:24px !important;
+}
+
+.hero-title{
+    font-size:28px;
+}
+
+.company-name{
+    font-size:28px;
+}
+
+.company-symbol{
+    font-size:18px;
+}
+
+.stock-card h3{
+    font-size:20px;
+}
+
+.info-box h4{
+    font-size:22px;
+}
+
+.price-card{
+    padding:30px 15px;
+}
+
+}
+
+
+
+
+/* ==========================
+AUTH PAGES
+========================== */
+
+.auth-section{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:linear-gradient(135deg,#0f172a,#1e3a8a);
+    padding:40px 0;
+}
+
+.auth-card{
+    background:#1e293b;
+    padding:40px;
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,.08);
+    box-shadow:0 20px 40px rgba(0,0,0,.3);
+}
+
+.auth-card h2{
+    font-weight:700;
+    color:#fff;
+}
+
+.auth-card label{
+    color:#d1d5db;
+    margin-bottom:8px;
+}
+
+.auth-input{
+    height:52px;
+    border-radius:12px;
+    border:1px solid rgba(255,255,255,.1);
+    background:#0f172a;
+    color:#fff;
+}
+
+.auth-input::placeholder{
+    color:#94a3b8;
+}
+
+.auth-input:focus{
+    background:#0f172a;
+    color:#fff;
+    border-color:#38bdf8;
+    box-shadow:0 0 0 .2rem rgba(56,189,248,.2);
+}
+
+.auth-card a{
+    text-decoration:none;
+    font-weight:600;
+}
+
+.auth-card .btn{
+    height:52px;
+    border-radius:12px;
+}
